@@ -1,0 +1,177 @@
+/* Vaidis & Dragons — bendras žurnalo stilius (sandara pagal „Mokslas tau“) */
+:root{
+  --paper:#F7F0DE;--rice:#F4EAD0;--soft:#EDE1C2;--rule:#DCC99C;
+  --ink:#1C130A;--ink2:#3D2B12;--mute:#6E5838;
+  --gold:#A07828;--gold2:#C9A84C;--red:#B83018;
+  --acc:#B83018;--tint:#F6E4D6;--amber:#9A5B0E;--warm:#FBEFDC;
+  --serif:'EB Garamond',Georgia,'Times New Roman',serif;
+  --disp:'Cinzel',Georgia,serif;
+  --sans:'Source Sans 3','Helvetica Neue',Arial,sans-serif;
+  --cjk:'Noto Serif SC','Noto Sans SC',serif;
+}
+.s-dien{--acc:#B83018;--tint:#F6E4D6}
+.s-dao{--acc:#8A6418;--tint:#F2E6C8}
+.s-med{--acc:#2F6B4F;--tint:#E2EEE4}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif)}
+a{color:inherit}
+img{max-width:100%}
+.cjk{font-family:var(--cjk)}
+
+/* Viršutinė juosta */
+.mast{border-bottom:1px solid var(--ink);background:rgba(247,240,222,.96);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
+.mast .in{max-width:1160px;margin:0 auto;min-height:62px;padding:0 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:.16em;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo i{font-style:normal;color:var(--red)}
+.mast nav{display:flex;gap:22px;font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.mast nav a{text-decoration:none;color:var(--ink2)}
+.mast nav a:hover,.mast nav a.on{color:var(--red)}
+.secbar{max-width:1160px;margin:0 auto;padding:10px 22px;display:flex;gap:22px;overflow-x:auto;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--rule)}
+.secbar a{white-space:nowrap;text-decoration:none}
+.secbar .dien{color:#B83018}.secbar .dao{color:#8A6418}.secbar .med{color:#2F6B4F}
+.secbar .cjk{letter-spacing:0;margin-right:4px}
+
+/* Straipsnio galva */
+.ahead{max-width:820px;margin:0 auto;padding:44px 22px 0}
+.cat{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.ahead h1{margin:14px 0 16px;font-size:clamp(38px,6.2vw,60px);line-height:1.05;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+.dek{margin:0;font-size:clamp(20px,2.6vw,24px);line-height:1.45;color:var(--ink2);font-style:italic;text-wrap:pretty}
+.by{margin-top:22px;padding-top:14px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-family:var(--sans);font-size:15px;color:var(--mute)}
+.by b{color:var(--ink);font-weight:600}
+.hero-fig{max-width:1000px;margin:30px auto 0;padding:0 22px}
+.hero-fig img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:2px;background:var(--tint)}
+.hero-fig figcaption{max-width:776px;margin:10px auto 0;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--mute)}
+
+/* Teksto stulpelis */
+.wrap{max-width:724px;margin:0 auto}
+.sec{padding:0 22px;margin-top:44px}
+.k{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h2{margin:8px 0 16px;font-size:clamp(28px,4.4vw,38px);line-height:1.12;font-weight:600;letter-spacing:-.005em;text-wrap:balance}
+p{margin:0 0 18px;font-size:21px;line-height:1.62;text-wrap:pretty;hyphens:auto}
+.body p{margin:0 0 18px}
+.drop{float:left;font-family:var(--disp);font-size:78px;line-height:.82;font-weight:700;padding:8px 10px 0 0;color:var(--acc)}
+blockquote{margin:44px 22px 8px;padding:22px 0;border-top:3px solid var(--acc);border-bottom:1px solid var(--rule);font-size:clamp(27px,4.4vw,36px);line-height:1.22;font-weight:500;font-style:italic;text-wrap:balance}
+blockquote .cjk{font-style:normal;color:var(--acc);margin-right:.3em}
+blockquote small{display:block;margin-top:12px;font-family:var(--sans);font-style:normal;font-weight:500;font-size:15px;line-height:1.45;color:var(--mute)}
+figure{margin:36px 22px 0;display:flex;flex-direction:column;gap:10px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--mute)}
+.gallery{max-width:1000px;margin:44px auto 0;padding:0 22px}
+.gallery .lab{padding-bottom:8px;border-bottom:2px solid var(--ink);margin-bottom:18px}
+.gallery .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--soft)}
+
+/* Žymės */
+.b{display:inline-block;font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.07em;text-transform:uppercase;padding:3px 8px;border-radius:3px;line-height:1.3;white-space:nowrap;vertical-align:2px;font-style:normal}
+.b .cjk{letter-spacing:0;margin-right:4px}
+.bh{background:var(--acc);color:#fff}
+.bc{background:var(--ink2);color:#fff}
+.bt{border:1.5px solid var(--mute);color:var(--mute);padding:1.5px 6.5px}
+
+/* Įspėjimai ir intarpai */
+.warn{background:var(--warm);border-left:4px solid var(--amber);border-radius:0 4px 4px 0;padding:16px 18px;margin:8px 0 18px}
+.warn p{font-size:18px;line-height:1.55;margin:6px 0 0}
+.warn .wt{font-family:var(--sans);font-weight:600;font-size:16px}
+.clock{background:var(--tint);margin-top:48px}
+.clock .wrap{padding:30px 22px 32px}
+.clock .t{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.clock .s{margin:4px 0 20px;font-family:var(--sans);font-size:15px;color:var(--ink2)}
+.tl{display:flex;flex-direction:column;gap:22px;border-left:2px solid var(--acc);padding-left:18px}
+.tl .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tl .time{font-size:22px;font-weight:600;color:var(--acc)}
+.tl .when{font-family:var(--sans);font-size:14px;color:var(--mute)}
+.tl p{margin:6px 0 0;font-size:19px;line-height:1.55}
+.trick{margin:44px 22px 0;border-top:3px solid var(--ink);padding-top:16px}
+.trick .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.trick .ti{font-size:28px;line-height:1.15;font-weight:600;margin:8px 0 10px}
+.trick p{font-size:20px;line-height:1.58;margin:0 0 12px}
+.yiji{display:grid;grid-template-columns:96px 1fr;gap:10px 14px;align-items:baseline;padding:12px 0;border-top:1px solid var(--rule)}
+.yiji:last-child{border-bottom:1px solid var(--rule)}
+.yiji p{margin:0;font-size:19px;line-height:1.5}
+.lab{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.note{margin:18px 0 0;font-size:18px;line-height:1.55;font-style:italic;color:var(--ink2)}
+.practice{margin-top:52px;background:var(--tint)}
+.practice .wrap{padding:34px 22px 36px}
+.practice .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px}
+.ing{display:flex;flex-direction:column;gap:3px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.ing .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ing .n{font-size:21px;font-weight:600}
+.ing p{margin:0;font-size:19px;line-height:1.5;color:var(--ink2)}
+.datag{border-top:2px solid var(--ink);margin:8px 0 18px}
+
+/* Straipsnio dalys */
+.part{margin:56px 22px 0;padding:18px 0 16px;border-top:3px solid var(--ink);border-bottom:1px solid var(--rule);display:flex;flex-direction:column;gap:6px}
+.part .pn{font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.part .pt{font-size:clamp(28px,4.4vw,36px);line-height:1.12;font-weight:600}
+
+/* Įrašų navigacija, šaltiniai */
+.series{max-width:724px;margin:48px auto 0;padding:0 22px;display:grid;grid-template-columns:1fr 1fr;gap:16px;font-family:var(--sans)}
+.series a{display:block;text-decoration:none;border-top:2px solid var(--ink);padding-top:10px}
+.series a span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.series a b{display:block;margin-top:4px;font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.25}
+.series a:hover b{color:var(--acc)}
+.series .nx{text-align:right;grid-column:2}
+.refs{margin:48px 22px 0;padding-top:14px;border-top:1px solid var(--ink);display:flex;flex-direction:column;gap:7px}
+.refs p{margin:0;font-family:var(--sans);font-size:14.5px;line-height:1.5;color:var(--ink2)}
+
+/* Kortelės */
+.more{max-width:1160px;margin:64px auto 0;padding:0 22px}
+.more .lab{padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.more .lab a{font-size:13px;color:var(--acc);text-decoration:none;letter-spacing:.08em}
+.more .lab a:hover{text-decoration:underline}
+.more .sub{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--mute);margin:10px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:34px 28px;margin-top:22px}
+.card{display:block;color:var(--ink);text-decoration:none}
+.th{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--tint);margin-bottom:14px}
+.glyph{display:grid;place-items:center;font-family:var(--cjk);font-weight:700;font-size:76px;color:var(--acc);background:var(--tint);border-bottom:3px solid var(--acc)}
+.card .cat{font-size:12px}
+.card h3{margin:8px 0 8px;font-size:25px;line-height:1.15;font-weight:600;text-wrap:balance}
+.card p{margin:0;font-size:18px;line-height:1.5;color:var(--ink2)}
+.card .meta{display:block;margin-top:10px;font-family:var(--sans);font-size:13.5px;color:var(--mute)}
+.card:hover h3{color:var(--acc)}
+.btn{display:inline-block;margin-top:16px;padding:11px 18px;background:var(--acc);color:#fff;font-family:var(--sans);font-weight:600;font-size:15px;letter-spacing:.02em;border-radius:3px;transition:background .15s}
+.card:hover .btn,.lead-story a:hover .btn{background:var(--ink)}
+.card .btn{margin-top:14px}
+
+/* Pradžios puslapis */
+.lead-story{max-width:1160px;margin:0 auto;padding:36px 22px 0}
+.lead-story a{display:grid;grid-template-columns:1.45fr 1fr;gap:34px;align-items:center;text-decoration:none;color:var(--ink)}
+.lead-story img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--soft)}
+.lead-story h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;margin:12px 0 14px}
+.lead-story .dek{font-size:21px}
+.lead-story .meta{display:block;margin-top:16px;font-family:var(--sans);font-size:14px;color:var(--mute)}
+.lead-story a:hover h2{color:var(--acc)}
+.sec-head{max-width:1160px;margin:0 auto;padding:44px 22px 0}
+.sec-head .cjk{font-size:54px;line-height:1;color:var(--acc);display:block;margin-bottom:10px}
+.sec-head h1{margin:6px 0 10px;font-size:clamp(38px,6vw,56px);line-height:1.05;font-weight:600}
+.about{max-width:1160px;margin:72px auto 0;padding:0 22px}
+.about .box{border-top:2px solid var(--ink);padding-top:16px;display:grid;grid-template-columns:1fr 1.6fr;gap:30px;align-items:center}
+.about h2{font-size:32px;margin:0 0 10px}
+.about p{font-size:20px;margin:0 0 12px}
+.about img{width:100%;height:auto;display:block}
+.about .q{font-style:italic;color:var(--ink2)}
+.about .q .cjk{display:block;font-style:normal;color:var(--gold);font-size:18px;margin-bottom:4px}
+
+.foot{margin-top:80px;background:var(--ink);color:var(--rice)}
+.foot .in{max-width:1160px;margin:0 auto;padding:34px 22px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+.foot .logo{color:var(--rice);font-size:22px}
+.foot .logo i{color:var(--gold2)}
+.foot p{margin:10px 0 0;font-family:var(--sans);font-size:15px;line-height:1.55;color:#CDBF9E;max-width:440px}
+.foot nav{display:flex;flex-direction:column;gap:8px;font-family:var(--sans);font-size:15px}
+.foot nav a{color:var(--rice);text-decoration:none}
+.foot nav a:hover{color:var(--gold2)}
+.foot .gl{font-family:var(--cjk);color:rgba(201,168,76,.45);letter-spacing:.6em}
+
+@media (max-width:760px){
+  .mast .in{flex-wrap:wrap;justify-content:center;padding:8px 16px;gap:6px}
+  .logo{font-size:19px}
+  .mast nav{gap:14px;font-size:12.5px;flex-wrap:wrap;justify-content:center}
+  .lead-story a{grid-template-columns:1fr;gap:16px}
+  .about .box{grid-template-columns:1fr;gap:10px}
+  p{font-size:19.5px}
+  .yiji{grid-template-columns:1fr;gap:6px}
+  .series{grid-template-columns:1fr}
+  .series .nx{grid-column:1}
+}
+.clock+.practice{margin-top:0}
